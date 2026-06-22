@@ -1,0 +1,218 @@
+[
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_bg_badge_low.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/bg_badge_low.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_filter.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_filter.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_warning.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_warning.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/color_nav_item_tint.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/color/nav_item_tint.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_bg_nav_indicator.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/bg_nav_indicator.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/layout_item_product.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/layout/item_product.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_chevron_right.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_chevron_right.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_calendar.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_bg_search_bar.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/bg_search_bar.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_bg_toggle_container.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/bg_toggle_container.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_launcher_apk.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_launcher_apk.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_bg_badge_out.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/bg_badge_out.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_search.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_delete.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/layout_item_dashboard_alert.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/layout/item_dashboard_alert.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_bg_badge_in.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/bg_badge_in.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_stock_in.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_stock_in.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/layout_activity_main.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_stock_record.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_stock_record.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_bg_card_low_stock.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/bg_card_low_stock.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/layout_activity_stock_transaction.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/layout/activity_stock_transaction.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_bg_empty_state_card.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/bg_empty_state_card.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_edit.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_products.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_products.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_clipboard.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_clipboard.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/layout_fragment_product_list.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/layout/fragment_product_list.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_stock_out.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_stock_out.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/layout_item_transaction.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/layout/item_transaction.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_dashboard.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_dashboard.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/layout_fragment_dashboard.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_bg_product_banner.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/bg_product_banner.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_bg_header_gradient.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/bg_header_gradient.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/layout_activity_transaction_history.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/layout/activity_transaction_history.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_add.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_bg_analytics_badge.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/bg_analytics_badge.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_bg_total_harga.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/bg_total_harga.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_check_circle.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_check_circle.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_bg_analytics_card_green.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/bg_analytics_card_green.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_bg_sku_badge.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/bg_sku_badge.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_analytics.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_analytics.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_barcode_scan.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_barcode_scan.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_bg_badge_healthy.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/bg_badge_healthy.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_bg_analytics_card_navy.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/bg_analytics_card_navy.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_bg_circle.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/bg_circle.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_back.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/layout_fragment_analytics.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/layout/fragment_analytics.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_bg_outlined_button.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/bg_outlined_button.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/layout_activity_add_edit_product.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/layout/activity_add_edit_product.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.sembako.inventori.app-merged_res-36:/drawable_ic_trend_up.xml.flat",
+        "source": "com.sembako.inventori.app-main-37:/drawable/ic_trend_up.xml"
+    }
+]
